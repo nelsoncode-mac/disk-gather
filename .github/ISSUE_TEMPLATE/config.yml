@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support & FAQ (Recommended)
+    url: https://nelsoncode.com/support/?utm_source=github&utm_medium=issue&utm_campaign=support
+    about: Check setup guides, system requirements, and troubleshooting tips.
+  - name: Submit Product Feedback
+    url: https://nelsoncode.com/feedback/?utm_source=github&utm_medium=issue&utm_campaign=feedback
+    about: Report a bug or share feature feedback directly with Nelson Code.
