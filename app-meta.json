@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "slug": "disk-gather",
+  "name": "Disk Gather",
+  "role": "Bring your files together.",
+  "category": "Drive Consolidation & Copy",
+  "badge": "For macOS",
+  "version": "1.0.39",
+  "build": "39",
+  "min_macos": "13.0",
+  "platform_label": "macOS 13 (Ventura) or later",
+  "architecture": "Apple Silicon (M1 or newer)",
+  "price_usd": "19.90",
+  "trial_days": 7,
+  "updated_at": "2026-12-25",
+  "product_url": "https://nelsoncode.com/products/disk-gather/",
+  "support_url": "https://nelsoncode.com/support/disk-gather/",
+  "download_url": "https://nelsoncode.com/download/",
+  "seo": {
+    "title": "Disk Gather for Mac – Dual-Drive File Consolidation | Nelson Code",
+    "description": "Consolidate files between external drives on Mac with preserved folder structure, safe resume, optional checksum verification, and direct streaming copy."
+  },
+  "marketing": {
+    "hero_title": "Consolidate years of external drives without filling your Mac.",
+    "tagline": "Bring your files together.",
+    "short_desc": "Copy and compare folders between Drive A and Drive B with preserved structure, safe skip-existing resume, optional checksum verification, and zero internal SSD staging.",
+    "situation_title": "When old drives pile up, moving everything by hand gets risky fast.",
+    "situation_body": "Projects, exports, and backups accumulate across aging USB drives. When it is time to gather everything onto one spacious new drive, plain drag-and-drop makes it easy to lose track of progress, run out of internal disk space, or overwrite the wrong folder.",
+    "pain_points": [
+      {
+        "title": "Manual copies lose track easily",
+        "desc": "Dragging large folders across Finder windows over hours makes it hard to see what finished, what was skipped, and where an interruption happened."
+      },
+      {
+        "title": "Internal SSD space gets wasted",
+        "desc": "Many workflows stage files on your Mac's internal drive before writing to the destination, slowing transfers and wearing down internal storage."
+      },
+      {
+        "title": "Folder structure is easy to break",
+        "desc": "Mixing nested subfolders by hand risks flattening years of organization or accidentally altering original files on the source drive."
+      }
+    ],
+    "solution_title": "A calm, side-by-side workspace built for two drives at a time.",
+    "solution_body": "Disk Gather puts Drive A and Drive B side by side in a native Mac interface. Select nested folders across either drive, compare metadata before copying, and stream files directly from source to destination while leaving original files untouched.",
+    "highlights": [
+      {
+        "title": "Direct streaming copy",
+        "desc": "Streams files through a bounded memory buffer with sequential reads and writes, avoiding internal SSD staging."
+      },
+      {
+        "title": "Preserved folder hierarchy",
+        "desc": "Check folders and files across multiple levels; overlapping selections are deduplicated automatically and relative paths stay intact."
+      },
+      {
+        "title": "Fast metadata compare",
+        "desc": "Compare Drive A and Drive B by file name, size, and modification date without reading full file contents."
+      },
+      {
+        "title": "Safe resume & checksums",
+        "desc": "Use Skip existing to resume interrupted copies cleanly, skip hidden system clutter, and enable optional checksum verification after writes."
+      }
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Connect Drive A and Drive B",
+        "desc": "Plug in your source and destination drives. Disk Gather detects connected external volumes automatically."
+      },
+      {
+        "step": "02",
+        "title": "Choose folders and options",
+        "desc": "Expand folders, check what you want to gather, and pick Skip existing or Overwrite, Skip system files, and Verify checksum."
+      },
+      {
+        "step": "03",
+        "title": "Compare, copy, and review",
+        "desc": "Run Compare to inspect differences or start copying immediately. Monitor speed, progress, and local activity logs in real time."
+      }
+    ],
+    "requirements": {
+      "Platform": "macOS 13 (Ventura) or later",
+      "Architecture": "Apple Silicon (M1 or newer)",
+      "License": "$19.90 paid license · 7-day free trial included"
+    },
+    "faqs": [
+      {
+        "q": "Does Disk Gather modify or delete files on my source drive during copy?",
+        "a": "No. Copying only reads from the source drive and writes to the destination drive. Original source files remain untouched unless you explicitly choose Trash and confirm moving selected items to the recoverable Finder Trash."
+      },
+      {
+        "q": "Does it use my Mac's internal SSD as a staging folder?",
+        "a": "No. Disk Gather streams files directly between the source and destination drives through memory without creating staging copies on your internal SSD."
+      },
+      {
+        "q": "How does Skip existing work when resuming a copy?",
+        "a": "Skip existing skips files that already exist at the same relative destination path with matching size and modification time. When Verify checksum is enabled, it also checks file content checksums."
+      },
+      {
+        "q": "What happens if I cancel a copy halfway through?",
+        "a": "Disk Gather stops safely and removes the unfinished in-progress file so you can resume later with Skip existing enabled."
+      }
+    ]
+  },
+  "support": {
+    "lead": "Everything you need to connect two drives, compare folders, copy cleanly, and activate your Disk Gather license.",
+    "getting_started": [
+      {
+        "step": "01",
+        "title": "Open Disk Gather and select drives",
+        "desc": "Connect your source and destination drives. Choose them from the Drive A and Drive B menus, or click Refresh if a drive was just attached."
+      },
+      {
+        "step": "02",
+        "title": "Browse and check folders",
+        "desc": "Expand folders to select specific subfolders or files across levels. Use Select All or Clear on either pane to adjust quickly."
+      },
+      {
+        "step": "03",
+        "title": "Review copy options",
+        "desc": "Choose Skip existing (recommended for resuming) or Overwrite. Keep Skip system files enabled to omit .DS_Store and ._* files, and turn on Verify checksum if you want integrity verification."
+      },
+      {
+        "step": "04",
+        "title": "Compare or start copying",
+        "desc": "Click Compare to inspect differences by metadata, or click Copy to confirm and start transferring. Click Stop anytime to cancel cleanly."
+      }
+    ],
+    "does": [
+      "Copy selected folders and files in either direction between Drive A and Drive B while keeping relative folder structure intact.",
+      "Deduplicate overlapping parent and child selections automatically so selected files are copied once.",
+      "Compare two drives or selected items by name, size, and modification date without reading file contents.",
+      "Stream files directly through memory without using your Mac's internal SSD as temporary staging space.",
+      "Save activity logs locally on your Mac instead of writing extra hidden log files to your destination drive."
+    ],
+    "does_not": [
+      "Modify or delete source files during a copy operation.",
+      "Perform automatic global deduplication across unrelated folders with different relative paths.",
+      "Sync deletions automatically between drives.",
+      "Upload your files, folder listings, or activity logs to any cloud service.",
+      "Guarantee recovery from physically failing or unreadable drives."
+    ],
+    "tips": [
+      {
+        "title": "Keep the copy calm on mechanical drives",
+        "desc": "Disk Gather reads and writes sequentially on one stream per drive to avoid excessive head seeking on hard disk drives."
+      },
+      {
+        "title": "Check free space before overwriting",
+        "desc": "The destination drive should have at least 512 MiB of free reserve space; the status bar highlights when a selection exceeds available space."
+      },
+      {
+        "title": "Use Compare before big transfers",
+        "desc": "When items are selected on both drives, Compare checks those selections directly. When only one side is selected, it compares by relative path against the other drive."
+      },
+      {
+        "title": "Open drives or logs quickly",
+        "desc": "Click Finder under Drive A or Drive B to reveal the current folder in Finder, or use Tools to view the latest activity log."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Why does Disk Gather say drives overlap?",
+        "a": "Copying a folder into itself or a subfolder inside it would cause an infinite loop. Choose two separate folders or drives before starting."
+      },
+      {
+        "q": "Where are detailed copy logs stored?",
+        "a": "Logs are saved locally on your Mac and never clutter your external destination drive. Use Tools → View Latest Log or Open Logs Folder to inspect them."
+      },
+      {
+        "q": "How does Disk Gather work offline?",
+        "a": "After your first online trial check or license activation, Disk Gather continues working offline on your Mac without needing a constant internet connection."
+      },
+      {
+        "q": "Can I switch between English and Simplified Chinese?",
+        "a": "Yes. Disk Gather automatically follows your macOS system language and supports both English and Simplified Chinese."
+      }
+    ],
+    "activation_steps": [
+      "Open Disk Gather while connected to the internet once to begin your 7-day free trial automatically.",
+      "To activate a paid license, choose License… from the Disk Gather menu bar item (or click the status badge at the bottom-right footer).",
+      "Paste your license key (prefix NC-DG-) and click Activate.",
+      "Once activated, the status badge updates to Licensed immediately and works offline on this Mac with no restart required."
+    ]
+  }
+}
